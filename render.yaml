@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: mi-app-verificaciones
+    env: static
+    staticPublishPath: ./
+    routes:
+      - type: rewrite
+        source: /verificacion/salvador
+        destination: /salvador.html
+      - type: rewrite
+        source: /verificacion/martin
+        destination: /martin.html
+      - type: rewrite
+        source: /verificacion/pablo
+        destination: /pablo.html
+      - type: rewrite
+        source: /verificacion/julio
+        destination: /julio.html
+      - type: rewrite
+        source: /latam/verificaciones/ecuador/franklintabango
+        destination: /mafe.html
+      - type: rewrite
+        source: /verificacion/nestor
+        destination: /nestor.html
