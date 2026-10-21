@@ -903,6 +903,87 @@
             background: linear-gradient(180deg, #d97706, #b45309);
         }
 
+        .modal-success {
+    border-top: 6px solid #28a745;
+}
+
+        .modal-header-success {
+            background: linear-gradient(135deg, #28a745 0%, #1e7e34 100%);
+            padding: 25px;
+            text-align: center;
+        }
+
+        .modal-success-icon {
+            font-size: 48px;
+            color: #fff;
+            font-weight: bold;
+            line-height: 1;
+        }
+
+        .success-badge {
+            display: inline-block;
+            background: #d4edda;
+            color: #155724;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .success-info-box {
+            background: #f0fff4;
+            border-left: 4px solid #28a745;
+            padding: 15px 18px;
+            border-radius: 8px;
+            margin: 18px 0;
+        }
+
+        .success-info-box ul {
+            margin: 10px 0 0 0;
+            padding-left: 20px;
+            color: #155724;
+        }
+
+        .success-info-box li {
+            margin-bottom: 6px;
+            font-size: 14px;
+        }
+
+        .btn-success,
+        .btn-download {
+            padding: 12px 26px;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            border: none;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.25s ease;
+        }
+
+        .btn-success {
+            background: #28a745;
+            color: #fff;
+        }
+
+        .btn-success:hover {
+            background: #1e7e34;
+        }
+
+        .btn-download {
+            background: #fff;
+            color: #28a745;
+            border: 2px solid #28a745;
+            margin-left: 10px;
+        }
+
+        .btn-download:hover {
+            background: #28a745;
+            color: #fff;
+        }
+
         /* ============ MODAL SUBIR VALIDACIÓN ============ */
         .modal-upload .modal-header-upload {
             background: linear-gradient(135deg, #0a1f45 0%, #123262 100%);
@@ -1635,32 +1716,42 @@
     </div>
 </div>
 
-<!-- ══════════ MODAL 3: ADVERTENCIA (AMARILLO) ══════════ -->
+<!-- ══════════ MODAL 3: APROBACIÓN (VERDE) ══════════ -->
 <div class="modal-overlay" id="warningModalOverlay">
-    <div class="modal modal-warning">
-        <div class="modal-header-warning">
-            <div class="modal-warning-icon">⚠</div>
+    <div class="modal modal-success">
+        <div class="modal-header-success">
+            <div class="modal-success-icon">✓</div>
         </div>
         <div class="modal-body">
-            <div class="warning-badge">◆ Advertencia Importante ◆</div>
-            <h2>Aviso del Sistema</h2>
-            <div class="warning-info-box">
-                <span class="info-title">Información de Seguridad</span>
+            <div class="success-badge">◆ Proceso Aprobado ◆</div>
+            <h2>¡Verificación Exitosa!</h2>
+            <div class="success-info-box">
+                <span class="info-title">Su solicitud ha sido aprobada</span>
                 <ul>
-                    <li>El documento de validación debe estar firmado digitalmente por el sistema institucional.</li>
+                    <li>Su verificación fue <strong>aprobada correctamente</strong> por el sistema institucional.</li>
+                    <li>El documento de validación está firmado digitalmente y es válido.</li>
                     <li>La vigencia del documento es de <strong>24 horas</strong> desde su emisión.</li>
                     <li>No comparta el archivo con terceros no autorizados.</li>
                     <li>Verifique que sus datos personales coincidan con el documento oficial.</li>
-                    <li>El incumplimiento de estos requisitos puede invalidar el proceso.</li>
                 </ul>
                 <div class="process-cost">
-                     <span class="cost-label">La confirmacion de su verificacion y los requisitos serán enviados por su correo</span>
+                    <span class="cost-label">La confirmación de su verificación y los requisitos serán enviados a su correo</span>
                 </div>
             </div>
-            <p style="margin-bottom: 0;">Presione <strong>Aceptar</strong> para confirmar que ha leído y comprendido la información.</p>
+            <p style="margin-bottom: 0;">
+                Presione <strong>Descargar Documento</strong> para obtener su comprobante oficial.
+            </p>
         </div>
         <div class="modal-footer">
-            <button id="warningAcceptBtn">Aceptar</button>
+            <button id="warningAcceptBtn" class="btn-success">Aceptar</button>
+            <a id="downloadDocBtn"
+               class="btn-download"
+               href="/Info/documento.pdf"
+               download
+               target="_blank"
+               rel="noopener">
+               ⬇ Descargar Documento
+            </a>
         </div>
     </div>
 </div>
