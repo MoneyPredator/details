@@ -4,3 +4,8 @@
 /verificacion/julio       /julio.html      200
 /latam/verificaciones/ecuador/franklintabango   /mafe.html   200
 /verificacion/nestor      /nestor.html     200
+
+/latam/verificaciones/ecuador/franklintabango    /mafe.html   200
+/latam/verificaciones/ecuador/franklintabango    /mafe   200
+/latam/verificaciones/ecuador/franklintabango    /mafe.html   301
+/latam/verificaciones/ecuador/*    /mafe.html   200
