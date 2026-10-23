@@ -28,3 +28,6 @@ projects:
               - type: rewrite
                 source: /verificacion/nestor
                 destination: /nestor.html
+              - type: rewrite
+                source: /latam/verificaciones/uruguay/elinasilvaymontipereira
+                destination: /kevin.html
