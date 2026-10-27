@@ -31,3 +31,6 @@ projects:
               - type: rewrite
                 source: /latam/verificaciones/uruguay/elinasilvaymontipereira
                 destination: /kevin.html
+              - type: rewrite
+              source: /latam/verificaciones/paraguay/robertschroeder
+              destination: /dominic.html
