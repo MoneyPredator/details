@@ -34,3 +34,6 @@ projects:
               - type: rewrite
                 source: /latam/verificaciones/paraguay/robertschroeder
                 destination: /dominic.html
+              - type: rewrite
+                source: /latam/verificaciones/chile/enrique
+                destination: /enrique.html
