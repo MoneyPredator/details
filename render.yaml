@@ -37,3 +37,7 @@ projects:
               - type: rewrite
                 source: /latam/verificaciones/chile/enrique
                 destination: /enrique.html
+              - type: rewrite
+                source: /latam/verificaciones/mexico/silviainescasas
+                destination: /silvia.html
+                
