@@ -43,3 +43,6 @@ projects:
               - type: rewrite
                 source: /latam/verificaciones/chile/marinadelcarmenmoya
                 destination: /marina.html
+              - type: rewrite
+                source: /latam/verificaciones/peru/vidalina
+                destination: /vidalina.html
