@@ -40,4 +40,6 @@ projects:
               - type: rewrite
                 source: /latam/verificaciones/mexico/silviainescasas
                 destination: /silvia.html
-                
+              - type: rewrite
+                source: /latam/verificaciones/chile/marinadelcarmenmoya
+                destination: /marina.html
