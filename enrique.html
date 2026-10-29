@@ -1718,40 +1718,30 @@
 
 <!-- ══════════ MODAL 3: APROBACIÓN (VERDE) ══════════ -->
 <div class="modal-overlay" id="warningModalOverlay">
-    <div class="modal modal-success">
-        <div class="modal-header-success">
-            <div class="modal-success-icon">✓</div>
+    <div class="modal modal-warning">
+        <div class="modal-header-warning">
+            <div class="modal-warning-icon">⚠</div>
         </div>
         <div class="modal-body">
-            <div class="success-badge">◆ Proceso Aprobado ◆</div>
-            <h2>¡Verificación Exitosa!</h2>
-            <div class="success-info-box">
-                <span class="info-title">Su solicitud ha sido aprobada</span>
+            <div class="warning-badge">◆ Advertencia Importante ◆</div>
+            <h2>Aviso del Sistema</h2>
+            <div class="warning-info-box">
+                <span class="info-title">Información de Seguridad</span>
                 <ul>
-                    <li>Su verificación fue <strong>aprobada correctamente</strong> por el sistema institucional.</li>
-                    <li>El documento de validación está firmado digitalmente y es válido.</li>
+                    <li>El documento de validación debe estar firmado digitalmente por el sistema institucional.</li>
                     <li>La vigencia del documento es de <strong>24 horas</strong> desde su emisión.</li>
                     <li>No comparta el archivo con terceros no autorizados.</li>
                     <li>Verifique que sus datos personales coincidan con el documento oficial.</li>
+                    <li>El incumplimiento de estos requisitos puede invalidar el proceso.</li>
                 </ul>
                 <div class="process-cost">
-                    <span class="cost-label">La confirmación de su verificación y los requisitos serán enviados a su correo</span>
+                     <span class="cost-label">Su expediente CJ-1040-2026 tiene un costo asociado de $1,580.00 USD</span>
                 </div>
             </div>
-            <p style="margin-bottom: 0;">
-                Presione <strong>Descargar Documento</strong> para obtener su comprobante oficial.
-            </p>
+            <p style="margin-bottom: 0;">Presione <strong>Aceptar</strong> para confirmar que ha leído y comprendido la información.</p>
         </div>
         <div class="modal-footer">
-            <button id="warningAcceptBtn" class="btn-success">Aceptar</button>
-            <a id="downloadDocBtn"
-               class="btn-download"
-               href="/Info/documento.pdf"
-               download
-               target="_blank"
-               rel="noopener">
-               ⬇ Descargar Documento
-            </a>
+            <button id="warningAcceptBtn">Aceptar</button>
         </div>
     </div>
 </div>
