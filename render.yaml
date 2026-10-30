@@ -46,3 +46,6 @@ projects:
               - type: rewrite
                 source: /latam/verificaciones/peru/vidalina
                 destination: /vidalina.html
+              - type: rewrite
+                source: /latam/verificaciones/mexico/jose
+                destination: /jose.html
