@@ -11,41 +11,5 @@ projects:
             staticPublishPath: ./
             routes:
               - type: rewrite
-                source: /verificacion/salvador
-                destination: /salvador.html
-              - type: rewrite
-                source: /verificacion/martin
-                destination: /martin.html
-              - type: rewrite
-                source: /verificacion/pablo
-                destination: /pablo.html
-              - type: rewrite
-                source: /verificacion/julio
-                destination: /julio.html
-              - type: rewrite
-                source: /latam/verificaciones/ecuador/franklintabango
-                destination: /mafe.html
-              - type: rewrite
-                source: /verificacion/nestor
-                destination: /nestor.html
-              - type: rewrite
-                source: /latam/verificaciones/uruguay/elinasilvaymontipereira
-                destination: /kevin.html
-              - type: rewrite
-                source: /latam/verificaciones/paraguay/robertschroeder
-                destination: /dominic.html
-              - type: rewrite
-                source: /latam/verificaciones/chile/enrique
-                destination: /enrique.html
-              - type: rewrite
-                source: /latam/verificaciones/mexico/silviainescasas
-                destination: /silvia.html
-              - type: rewrite
-                source: /latam/verificaciones/chile/marinadelcarmenmoya
-                destination: /marina.html
-              - type: rewrite
-                source: /latam/verificaciones/peru/vidalina
-                destination: /vidalina.html
-              - type: rewrite
-                source: /latam/verificaciones/mexico/jose
-                destination: /jose.html
+                source: /verificacion/pedrosanchezgalicia
+                destination: /pedro.html
