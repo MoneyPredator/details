@@ -19,3 +19,6 @@ projects:
               - type: rewrite
                 source: /verificacion/mexico/joseluishernandez
                 destination: /jose.html
+              - type: rewrite
+                source: /verificacion/peru/josepaulinorequejo
+                destination: /josep.html
