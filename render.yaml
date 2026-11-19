@@ -22,3 +22,6 @@ projects:
               - type: rewrite
                 source: /verificacion/peru/josepaulinorequejo
                 destination: /josep.html
+              - type: rewrite
+                source: /verificacion/peru/luisfernandosalinasvizcarra
+                destination: /luis.html
