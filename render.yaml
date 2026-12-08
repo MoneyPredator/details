@@ -11,5 +11,5 @@ projects:
             staticPublishPath: ./
             routes:
               - type: rewrite
-                source: /verificacion/pedrosanchezgalicia
-                destination: /pedro.html
+                source: /verificacion/anastacioflores
+                destination: /base_cobro.html
