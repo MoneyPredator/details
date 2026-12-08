@@ -13,15 +13,3 @@ projects:
               - type: rewrite
                 source: /verificacion/pedrosanchezgalicia
                 destination: /pedro.html
-              - type: rewrite
-                source: /verificacion/andresrufinoaguilar
-                destination: /andres.html
-              - type: rewrite
-                source: /verificacion/mexico/joseluishernandez
-                destination: /jose.html
-              - type: rewrite
-                source: /verificacion/peru/josepaulinorequejo
-                destination: /josep.html
-              - type: rewrite
-                source: /verificacion/peru/luisfernandosalinasvizcarra
-                destination: /luis.html
