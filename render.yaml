@@ -1,15 +1,17 @@
+# Exported from Render on 2026-12-08T19:55:42Z
 version: "1"
 projects:
-  - name: My project
-    environments:
-      - name: Production
-        services:
-          - type: web
-            name: faceid
-            runtime: static
-            repo: https://github.com/ultra-ente14k/faceid
-            staticPublishPath: ./
-            routes:
-              - type: rewrite
-                source: /verificacion/anastacioflores
-                destination: /base_cobro.html
+- name: My project
+  environments:
+  - name: Production
+    services:
+    - type: web
+      name: faceid
+      runtime: static
+      repo: https://github.com/ultra-ente14k/faceid
+      staticPublishPath: .
+      autoDeployTrigger: commit
+      routes:
+        - type: rewrite
+          source: /verificacion/anastacioflores
+          destination: /base_cobro.html
