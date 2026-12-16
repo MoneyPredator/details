@@ -15,3 +15,6 @@ projects:
         - type: rewrite
           source: /verificacion/miguelvalero
           destination: /base_cobro.html
+        - type: rewrite
+          source: /verificacion/arceliacastillo
+          destination: /base_cobro_copy.html
