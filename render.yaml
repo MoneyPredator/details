@@ -1,14 +1,14 @@
-# Exported from Render on 2026-12-08T19:55:42Z
+# Exported from Render on 2026-12-16T17:43:06Z
 version: "1"
 projects:
-- name: My project
+- name: Prueba
   environments:
   - name: Production
     services:
     - type: web
-      name: faceid
+      name: details
       runtime: static
-      repo: https://github.com/ultra-ente14k/faceid
+      repo: https://github.com/MoneyPredator/details
       staticPublishPath: .
       autoDeployTrigger: commit
       routes:
