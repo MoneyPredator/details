@@ -13,5 +13,5 @@ projects:
       autoDeployTrigger: commit
       routes:
         - type: rewrite
-          source: /verificacion/franciscojacinto
+          source: /verificacion/miguelvalero
           destination: /base_cobro.html
