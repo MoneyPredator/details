@@ -19,5 +19,5 @@ projects:
           source: /verificacion/arceliacastillo
           destination: /base_cobro_copy.html
         - type: rewrite
-          source: /verificacion/victornoemelorivera
+          source: /verificacion/godofredoceferino
           destination: /base_cobro_copy2.html
